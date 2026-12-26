@@ -1,0 +1,21 @@
+name: Human authorship
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  human-authorship:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: ClearMeasureLabs/human-authorship-hooks@v0.1.0
+        with:
+          mode: fail

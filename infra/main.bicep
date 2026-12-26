@@ -52,8 +52,9 @@ var sqlLocation = union({ sqlLocation: location }, system.system).sqlLocation
 var rawEnvironment = first(filter(system.environments, e => e.name == environmentName))!
 var environment = union({ appLocation: location, appCpu: '0.5' }, rawEnvironment)
 var capabilities = union(['baseline'], environment.capabilities)
-var systemAppEnvironment = union({ appEnvironment: {} }, system.azure).appEnvironment
-var usesSystemAppEnvironment = !empty(systemAppEnvironment)
+var rawSystemAppEnvironment = union({ appEnvironment: {} }, system.azure).appEnvironment
+var usesSystemAppEnvironment = !empty(rawSystemAppEnvironment)
+var systemAppEnvironment = union({ location: '', name: '', resourceGroup: '' }, rawSystemAppEnvironment)
 var sharedWith = string(union({ sharesAppEnvironmentWith: '' }, rawEnvironment).sharesAppEnvironmentWith)
 var hostEnvironment = empty(sharedWith) ? rawEnvironment : first(filter(system.environments, e => e.name == sharedWith))!
 var appLocation = usesSystemAppEnvironment ? string(systemAppEnvironment.location) : union({ appLocation: location }, hostEnvironment).appLocation
@@ -139,7 +140,7 @@ var containerApps = map(containerDeployables, d => {
     ? ''
     : resourceId('Microsoft.ManagedIdentity/userAssignedIdentities', 'id-${slug}-${environmentName}-${d.name}')
   settings: map(
-    items(union(d.settings, d.environmentSettings[?environmentName] ?? {})),
+    items(union(d.settings, any(d.environmentSettings)[?environmentName] ?? {})),
     s => { name: s.key, value: string(s.value) }
   )
   secrets: filter(

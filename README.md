@@ -53,3 +53,7 @@ In Octopus, two kinds of project run against these environments:
 | Remove an environment | Delete it from `system.json` and its folder, and delete its stack (`az stack group delete --action-on-unmanage deleteResources`) |
 
 Local check before a pull request: `pwsh -NoProfile -File scripts/test-system.ps1`.
+
+## Commit authorship
+
+Copyright law requires a human author, so commit authorship records the person who made the commit. Install the hooks with `pre-commit install`.
