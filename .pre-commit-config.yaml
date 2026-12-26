@@ -1,0 +1,11 @@
+# Human authorship hooks: https://github.com/ClearMeasureLabs/human-authorship-hooks
+default_install_hook_types:
+  - commit-msg
+  - prepare-commit-msg
+
+repos:
+  - repo: https://github.com/ClearMeasureLabs/human-authorship-hooks
+    rev: v0.1.0
+    hooks:
+      - id: human-author-commit-msg
+      - id: human-author-prepare-commit-msg
