@@ -130,8 +130,8 @@ var generatedSecretNames = map(filter(containerSecrets, s => s.generate), s => s
 var secretDeployables = filter(containerDeployables, d => !empty(d.secrets))
 var containerApps = map(containerDeployables, d => {
   name: d.name
-  port: d.port
-  healthPath: d.healthPath
+  port: any(d).port
+  healthPath: any(d).healthPath
   cpu: string(d.cpu)
   alwaysOn: d.alwaysOn && (empty(d.alwaysOnEnvironments) || contains(d.alwaysOnEnvironments, environmentName))
   database: d.database
