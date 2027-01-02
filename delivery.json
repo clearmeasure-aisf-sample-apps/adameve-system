@@ -1,0 +1,146 @@
+{
+  "generated": "2027-01-02T16:41:06Z",
+  "environments": [
+    {
+      "name": "tdd",
+      "deployables": [
+        {
+          "name": "web",
+          "version": "1.0.42",
+          "deployedAt": "2026-12-26T22:35:56Z",
+          "signedOffBy": null,
+          "reason": null,
+          "lastPersonSignOff": null,
+          "commit": "c30f9afdc8c1b04061582004ef99ef0d30aaa9ce",
+          "commitAt": "2026-12-26T22:08:42Z",
+          "leadTimeHours": 0.5,
+          "behindFirst": {
+            "versions": 0,
+            "days": 0
+          },
+          "deploymentsLast7Days": 1,
+          "failedLast7Days": 0,
+          "releaseUrl": "https://clearmeasure.octopus.app/app#/Spaces-395/projects/adameve-web/deployments/releases/1.0.42"
+        },
+        {
+          "name": "dashboard",
+          "version": "1.0.5",
+          "deployedAt": "2026-12-26T21:46:40Z",
+          "signedOffBy": null,
+          "reason": null,
+          "lastPersonSignOff": null,
+          "commit": "e50dd17d2fe7e7c7316c6e621b4735b02e1bd342",
+          "commitAt": "2026-12-26T21:38:08Z",
+          "leadTimeHours": 0.1,
+          "behindFirst": {
+            "versions": 0,
+            "days": 0
+          },
+          "deploymentsLast7Days": 1,
+          "failedLast7Days": 0,
+          "releaseUrl": "https://clearmeasure.octopus.app/app#/Spaces-395/projects/adameve-dashboard/deployments/releases/1.0.5"
+        },
+        {
+          "name": "system",
+          "version": "1.0.8",
+          "deployedAt": "2026-12-26T21:50:19Z",
+          "signedOffBy": null,
+          "reason": null,
+          "lastPersonSignOff": null,
+          "commit": "5f70d455a7281837687fa7753019c30cf525fc2a",
+          "commitAt": "2026-12-26T21:41:44Z",
+          "leadTimeHours": 0.1,
+          "behindFirst": {
+            "versions": 0,
+            "days": 0
+          },
+          "deploymentsLast7Days": 1,
+          "failedLast7Days": 0,
+          "releaseUrl": "https://clearmeasure.octopus.app/app#/Spaces-395/projects/adameve-system/deployments/releases/1.0.8"
+        }
+      ],
+      "health": {
+        "last24Hours": {
+          "reports": 24,
+          "healthy": 24
+        },
+        "last7Days": {
+          "reports": 101,
+          "healthy": 101
+        },
+        "lastFailure": null
+      }
+    },
+    {
+      "name": "prod",
+      "deployables": [
+        {
+          "name": "web",
+          "version": "1.0.25",
+          "deployedAt": "2026-10-10T16:22:41Z",
+          "signedOffBy": "ai-ops",
+          "reason": "Title screen and creation days (S4), the Three.js renderer with a perspective camera, figures without leaf coverings and the art pass, to prod: Jeffrey Palermo saw them in tdd and answered on 2026-10-10: All good, then Do it, to the question whether to promote. Release 1.0.25 passed its build and is verified in tdd.",
+          "lastPersonSignOff": null,
+          "commit": "aa9c992bdef0dd3a43caeb72866f50a100f926e5",
+          "commitAt": "2026-10-10T09:19:18Z",
+          "leadTimeHours": 7.1,
+          "behindFirst": {
+            "versions": 1,
+            "days": 6.8
+          },
+          "deploymentsLast7Days": 0,
+          "failedLast7Days": 0,
+          "releaseUrl": "https://clearmeasure.octopus.app/app#/Spaces-395/projects/adameve-web/deployments/releases/1.0.25"
+        },
+        {
+          "name": "dashboard",
+          "version": null,
+          "deployedAt": null,
+          "signedOffBy": null,
+          "reason": null,
+          "lastPersonSignOff": null,
+          "commit": null,
+          "commitAt": null,
+          "leadTimeHours": null,
+          "behindFirst": {
+            "versions": null,
+            "days": null
+          },
+          "deploymentsLast7Days": 0,
+          "failedLast7Days": 0,
+          "releaseUrl": null
+        },
+        {
+          "name": "system",
+          "version": "1.0.7",
+          "deployedAt": "2026-10-09T16:43:06Z",
+          "signedOffBy": "ai-ops",
+          "reason": "Prod follows tdd: the kit template sync (capability checks of an adopted application, kit pull request 81); it changes no resource. The system run that made the release is green, capabilities included.",
+          "lastPersonSignOff": null,
+          "commit": "948bef6bdb4e66cbd647a0c15dac27ab01faf67f",
+          "commitAt": "2026-10-09T16:31:18Z",
+          "leadTimeHours": 0.2,
+          "behindFirst": {
+            "versions": 1,
+            "days": 6.8
+          },
+          "deploymentsLast7Days": 0,
+          "failedLast7Days": 0,
+          "releaseUrl": "https://clearmeasure.octopus.app/app#/Spaces-395/projects/adameve-system/deployments/releases/1.0.7"
+        }
+      ],
+      "health": {
+        "last24Hours": {
+          "reports": 24,
+          "healthy": 24
+        },
+        "last7Days": {
+          "reports": 101,
+          "healthy": 101
+        },
+        "lastFailure": null
+      }
+    }
+  ],
+  "failover": null
+}
